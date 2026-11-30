@@ -13,10 +13,22 @@ i hope to be half a man St Augustine was <br> i read Dostoevsky <br>Radiohead OK
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prakbunlong53@gmail.com)
 
 
-<!-- Snake Game Repo View -->
-
+<!-- GitHub Contribution Snake -->
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Bunlong-Prak/Bunlong-Prak/output/github-snake-dark.svg"
+    />
+    <sources
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Bunlong-Prak/Bunlong-Prak/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Bunlong-Prak/Bunlong-Prak/output/github-snake.svg"
+    />
+  </picture>
 </div>
 
 # 💻 Tech Stack:
